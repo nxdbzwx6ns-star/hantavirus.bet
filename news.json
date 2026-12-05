@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:35:06.561916+00:00",
+  "updated": "2026-12-05T10:17:38.726313+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -12,14 +12,6 @@
       "source": "Google News",
       "date": "2026-12-04T15:59:03+00:00",
       "raw_date": "Fri, 04 Dec 2026 15:59:03 GMT"
-    },
-    {
-      "title": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94eXN2UXNaTmhqTlZJbzVfaTR5b1dQVUtSM1hMQXRtVjJaclgteEtGWjFIR25tMmdCa3hZbEdRNDFSNmJfZGhLTkh2S2JjWEl3UWdmczN4aks2Sm5zZmpjU2JHNXVPd0pMTENTOXc5bTU2N2pJbnh1aA?oc=5",
-      "description": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention &nbsp;&nbsp; the-innovation.org",
-      "source": "Google News",
-      "date": "2026-12-03T11:34:07+00:00",
-      "raw_date": "Thu, 03 Dec 2026 11:34:07 GMT"
     },
     {
       "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
@@ -345,6 +337,14 @@
       "title": "Public Health Alerts: Andes hantavirus on a cruise ship, 2026 - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1NEU2laM25sdWRRZFp1QVU5dG9RTXI0ZUUwMURaZlZUOC1WaGRIVERpQ2dwNFJYVDZBeTFxaU82dG4yOEphWWRfVFRHbmN5STF6RWlocUJ1N2tIckFWRWtVbmh4ZFVNejdxeE5hU21EcDdGdzFpMkFCajBVMGZSWlQ4dWJuVDRIRDhwQll6eENhTFRCTS1xX2YzWUxmeEw5Wmk2dw?oc=5",
       "description": "Public Health Alerts: Andes hantavirus on a cruise ship, 2026 &nbsp;&nbsp; CIDRAP",
+      "source": "Google News",
+      "date": "2026-05-20T07:00:00+00:00",
+      "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
+      "description": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
       "source": "Google News",
       "date": "2026-05-20T07:00:00+00:00",
       "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
