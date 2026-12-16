@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:09:00.443239+00:00",
+  "updated": "2026-12-16T15:49:54.164882+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -18,8 +18,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
       "description": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius &nbsp;&nbsp; Government.nl",
       "source": "Google News",
-      "date": "2026-12-04T15:59:03+00:00",
-      "raw_date": "Fri, 04 Dec 2026 15:59:03 GMT"
+      "date": "2026-12-05T08:00:00+00:00",
+      "raw_date": "Sat, 05 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
@@ -62,14 +62,6 @@
       "raw_date": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFA5WWxzUUFSWTBjemkyUkVZTTQwdFphbnVzbkZmYW9OQi1ReFJHUGtKYmRBVnZDN0pUeDdsbVlJcGYxTm5PZUFWVzR1T0EtU0RFeTJTZEV3RGZySVpNX2JvUGQyempxMGZnUWJLZlVPLW9TVUlyR1FVMUZwZzVSdmtaaUtHemxZSnh4U2hlOXRSQ093UTVJanNwUDdSZ05qWEg4MTYxb181S3FHc1BNc1l3eVBkZ0hWRU5HaVlNQUZScG8?oc=5",
-      "description": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia &nbsp;&nbsp; Science Media Centre España",
-      "source": "Google News",
-      "date": "2026-11-12T08:00:00+00:00",
-      "raw_date": "Thu, 12 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts - Forbes",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5",
       "description": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts &nbsp;&nbsp; Forbes",
@@ -78,20 +70,20 @@
       "raw_date": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5",
+      "description": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "source": "Google News",
+      "date": "2026-10-23T07:00:00+00:00",
+      "raw_date": "Fri, 23 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5",
       "description": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
       "source": "Google News",
       "date": "2026-10-13T07:00:00+00:00",
       "raw_date": "Tue, 13 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "What is hantavirus? Symptoms, spread and prevention explained by an expert - The University of Utah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0ZpWjFYVHdhSERqNHVzd3l0MXJlNVdycWhBd1F2eTNIQkh3MmwwaEhuVzNyUGUxTzFadmxQVmhwcHJFU21tWHk4MHd5R3ZKSklKU1FGOGw2Tm5LRmk0MU11Y1hKb3dpaExUaEZUOUZESEk1ekFfSHdrbk41bHZGZmhSalByX2JSSk9xVWhJazllVVBDRXprTGhtVW5BV3dBTi1HdXhhSk5JUmktdjk0?oc=5",
-      "description": "What is hantavirus? Symptoms, spread and prevention explained by an expert &nbsp;&nbsp; The University of Utah",
-      "source": "Google News",
-      "date": "2026-10-08T07:00:00+00:00",
-      "raw_date": "Thu, 08 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Of mice and men: Examining how hantavirus leaps from rodent to human - Virginia Tech News",
@@ -142,6 +134,14 @@
       "raw_date": "Tue, 21 Jul 2026 07:00:00 GMT"
     },
     {
+      "title": "After cruise ship outbreak, review examines how hantavirus affects the brain - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWFpISWdEa0kzWm1RTDU5dk85U09ZX2IwbjVweXlkMWZTMUpFSGpXYVVFcEhEaU45OU9uSk9sQ1BOaTVNVE1ZS1VMamx3a1lkWjVCLWFjQkQ0aGhoZkoyVGNwSDZ3T040WkpTc19VWXZXcG1jSVZTbXV2VzV0ZTlETTN1NlhSdDY1Sl9mZ0o3TElrQWVFWTFSQTNLWU9fdC1uT1E5UnRBWWJxUzRiX3c?oc=5",
+      "description": "After cruise ship outbreak, review examines how hantavirus affects the brain &nbsp;&nbsp; CIDRAP",
+      "source": "Google News",
+      "date": "2026-07-20T07:00:00+00:00",
+      "raw_date": "Mon, 20 Jul 2026 07:00:00 GMT"
+    },
+    {
       "title": "HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case - HHS.gov",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5",
       "description": "HHS Successfully Concludes Hantavirus Response Effort; Monitoring Ends with No Positive U.S. Case &nbsp;&nbsp; HHS.gov",
@@ -164,6 +164,14 @@
       "source": "Google News",
       "date": "2026-06-24T07:00:00+00:00",
       "raw_date": "Wed, 24 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Could a hantavirus vaccine be on the horizon? - Gavi, the Vaccine Alliance",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pODN6WXNJWS1hcHN4ZU9CVUZmeTNOTzV5ZkY3X3ZxQlBqNFVVUUQ4QnR2R2E1Nk53cTFwMWMzOEkzZ3dJTEdweTlHYjF3MEUyYmlaZm43VE9VNjI0UWcyQ3lZdEtIZEVYUDZuWjlXcGdaal9hNldCbw?oc=5",
+      "description": "Could a hantavirus vaccine be on the horizon? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
+      "source": "Google News",
+      "date": "2026-06-17T07:00:00+00:00",
+      "raw_date": "Wed, 17 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak - World Health Organization (WHO)",
@@ -204,6 +212,14 @@
       "source": "Google News",
       "date": "2026-06-05T07:00:00+00:00",
       "raw_date": "Fri, 05 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "From Rodents to Reality: What Healthcare Workers and the Public Should Know About Andes Hantavirus - National Emerging Special Pathogens Training & Education Center",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2hMOVZ0RU5jbjhVSmtkcXhYanFWdkJiOGR5VHBXclI2ODZsLXF2cUpJUm1WeGtBNHVlbVhsMWNjdk5pM3VtdS1SNUdTQXp5NG5Pc2xEOTFSVGV5QnQ1X2RTUWZLelJrY29HU1ZBOUQ1S0xZMFJfQ3hzN3I4YnRicy1aVDY2TWNQYk9vVGI3TGlBNFB3cDNMY0w2S01tNFFObnFHZTZGaEVnMFRFNzhwRnhvSk00ZkxPSG9aaWFyUHJTQ3NKWmc?oc=5",
+      "description": "From Rodents to Reality: What Healthcare Workers and the Public Should Know About Andes Hantavirus &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "source": "Google News",
+      "date": "2026-06-04T07:00:00+00:00",
+      "raw_date": "Thu, 04 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "Amid Ebola and Hantavirus, science-based information critical for communities as countries strengthen preparedness - World Health Organization (WHO)",
@@ -388,22 +404,6 @@
       "source": "Google News",
       "date": "2026-05-15T07:00:00+00:00",
       "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Hantavirus can persist in semen for years, but that doesn’t mean it stays contagious - Scientific American",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcjlJZkloeTdwTmtSTzBLOGp3QklHdnkySlYySVhjMmlJcHpIbHpnMDZpR09adFdMZk1yd2hybWM4V2JUTXhGQnJlRnNZdUtRbks4cWQ4clZwM1hmcGZzZGdwUHRiemYwQnpYdlJEWkRTZWt4WGtZa3BGeVBrSGNReXB5OHBJeTBKTVNkZHF0MjhkVFJUa2N5dFBfendSUU1CS0c1SU93THo3NkVmWTZOb0E4RDdoTkJPdGM3eTk1VFR3U01IdlZ3?oc=5",
-      "description": "Hantavirus can persist in semen for years, but that doesn’t mean it stays contagious &nbsp;&nbsp; Scientific American",
-      "source": "Google News",
-      "date": "2026-05-15T07:00:00+00:00",
-      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Hantavirus Outbreak 2026 - Johns Hopkins Medicine",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycG82MWo4bXhqZjRRZk9ldkJGVjVfVXd6c191UzN0djJMMDA3MXZiTTNyVEdIWC1OdzdCWFNtQTBXNzVQYk9zQXJIV015M2dJcGhFMHpCZnhwcjdBT3VySHJZdXhwS1BUY2FJ?oc=5",
-      "description": "Hantavirus Outbreak 2026 &nbsp;&nbsp; Johns Hopkins Medicine",
-      "source": "Google News",
-      "date": "2026-05-14T07:00:00+00:00",
-      "raw_date": "Thu, 14 May 2026 07:00:00 GMT"
     }
   ]
 }
