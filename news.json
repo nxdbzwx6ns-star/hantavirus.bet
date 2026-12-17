@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:02:50.826124+00:00",
+  "updated": "2026-12-17T10:48:26.272711+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -10,8 +10,8 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5",
       "description": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years &nbsp;&nbsp; CIDRAP",
       "source": "Google News",
-      "date": "2026-12-15T23:01:53+00:00",
-      "raw_date": "Tue, 15 Dec 2026 23:01:53 GMT"
+      "date": "2026-12-16T00:37:06+00:00",
+      "raw_date": "Wed, 16 Dec 2026 00:37:06 GMT"
     },
     {
       "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
@@ -28,6 +28,14 @@
       "source": "Google News",
       "date": "2026-12-05T08:00:00+00:00",
       "raw_date": "Sat, 05 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamE4UDIwOVVjaFpzMFk2Y21fWHBZc0t1VDBnUUlKQkR4b2hWbDNNZFp5NjBHMjltN0xTdHBUT1M5bE9HX29WT3NJOS1YREtRWk1ndXU0Vy1NdjJyd0E2V0R3dEZiY25ybDFwRmtFXzY4UE1jb2RiTkE1M3BqcjBvRlM4M29SeG5xSjBJZlFNdTZ1YlZkOHkyV3RZZm55ZkV3YXZCMTBXcDk3ZHRfdEFlUEhOUkxidHJjalFnUmw3U2ItVXhDQm9hQnFiLW1ERXVXQlhBVg?oc=5",
+      "description": "Studies Trace Cruise Ship Hantavirus to Patagonia &nbsp;&nbsp; Respiratory Therapy",
+      "source": "Google News",
+      "date": "2026-11-25T08:00:00+00:00",
+      "raw_date": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
@@ -78,6 +86,14 @@
       "raw_date": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5",
+      "description": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "source": "Google News",
+      "date": "2026-10-23T07:00:00+00:00",
+      "raw_date": "Fri, 23 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5",
       "description": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
@@ -100,6 +116,14 @@
       "source": "Google News",
       "date": "2026-09-24T07:00:00+00:00",
       "raw_date": "Thu, 24 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFNFX2NXcXVsU3dlYURXMUFhSTRsRnlJdFBzSURiUE1kQTEwYm9SVERZa1hUMldIVS1Xamc3SzNGSWVHRUt0S2h1WHoyWl9kdWViRm9BeXRXVFBJZTZFRG5POGQzYlRVSjZkT2tiUmlLam5IdVd2WHdTa2M2UUt1WE5uWVZwQUU5Nm02RWVTNVJ1T1JpX285Y2poTThSLWxoOExmY0d1ejA2Um96ZGVkV3Q0eUFVSFhmai14SFdjLXk?oc=5",
+      "description": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "source": "Google News",
+      "date": "2026-09-22T07:00:00+00:00",
+      "raw_date": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
       "title": "Hantavirus: biology, immune responses, and pathogenesis - Nature",
@@ -174,14 +198,6 @@
       "raw_date": "Wed, 24 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5",
-      "description": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship &nbsp;&nbsp; CIDRAP",
-      "source": "Google News",
-      "date": "2026-06-24T07:00:00+00:00",
-      "raw_date": "Wed, 24 Jun 2026 07:00:00 GMT"
-    },
-    {
       "title": "Could a hantavirus vaccine be on the horizon? - Gavi, the Vaccine Alliance",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pODN6WXNJWS1hcHN4ZU9CVUZmeTNOTzV5ZkY3X3ZxQlBqNFVVUUQ4QnR2R2E1Nk53cTFwMWMzOEkzZ3dJTEdweTlHYjF3MEUyYmlaZm43VE9VNjI0UWcyQ3lZdEtIZEVYUDZuWjlXcGdaal9hNldCbw?oc=5",
       "description": "Could a hantavirus vaccine be on the horizon? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
@@ -230,14 +246,6 @@
       "raw_date": "Fri, 05 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "From Rodents to Reality: What Healthcare Workers and the Public Should Know About Andes Hantavirus - National Emerging Special Pathogens Training & Education Center",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2hMOVZ0RU5jbjhVSmtkcXhYanFWdkJiOGR5VHBXclI2ODZsLXF2cUpJUm1WeGtBNHVlbVhsMWNjdk5pM3VtdS1SNUdTQXp5NG5Pc2xEOTFSVGV5QnQ1X2RTUWZLelJrY29HU1ZBOUQ1S0xZMFJfQ3hzN3I4YnRicy1aVDY2TWNQYk9vVGI3TGlBNFB3cDNMY0w2S01tNFFObnFHZTZGaEVnMFRFNzhwRnhvSk00ZkxPSG9aaWFyUHJTQ3NKWmc?oc=5",
-      "description": "From Rodents to Reality: What Healthcare Workers and the Public Should Know About Andes Hantavirus &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
-      "source": "Google News",
-      "date": "2026-06-04T07:00:00+00:00",
-      "raw_date": "Thu, 04 Jun 2026 07:00:00 GMT"
-    },
-    {
       "title": "Amid Ebola and Hantavirus, science-based information critical for communities as countries strengthen preparedness - World Health Organization (WHO)",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORXZ3VVFnU0t4S1pVaVJULXhfLU1rWnpGRzFpWlZGYk9aWHNnOXRFeVN4eGZ0c1owNFNjQXFBSmVQN0JDZ2ZjOUpmRFdoWDcxVFpISS00cXRFSU1GMDBtY3VsbXp0LVl1UlY3X3RpTVp1MFNXNnBnOTdUdlhDbk5DTg?oc=5",
       "description": "Amid Ebola and Hantavirus, science-based information critical for communities as countries strengthen preparedness &nbsp;&nbsp; World Health Organization (WHO)",
@@ -268,6 +276,14 @@
       "source": "Google News",
       "date": "2026-05-26T21:23:02+00:00",
       "raw_date": "Tue, 26 May 2026 21:23:02 GMT"
+    },
+    {
+      "title": "Why is hantavirus so deadly? It’s not what you may think - Science News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YcU5LRG9pTzJuYVptVm40dlR0UDJ2ZFBtcHlZQkpMclpORF9fdEczOHF6LXZSdUF5cEM5X0ZIdTNVYXR2UkJJcVFiRkFTMDRlQjlWeHZpc1lydERXd21kVFNUU0x2WXozMkt0NmwxN19nNFJyMWtrRkpWSnRVUQ?oc=5",
+      "description": "Why is hantavirus so deadly? It’s not what you may think &nbsp;&nbsp; Science News",
+      "source": "Google News",
+      "date": "2026-05-26T07:00:00+00:00",
+      "raw_date": "Tue, 26 May 2026 07:00:00 GMT"
     },
     {
       "title": "Cruise ship hantavirus outbreak in remote island communities - The Lancet",
@@ -334,17 +350,17 @@
       "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
-      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
-      "description": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
+      "title": "American cruise ship passengers push for home quarantine after hantavirus exposure - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclQtMWg3Mkd2QzIySlpkc3NZWjZodFdHTm1FTXhnbVRnTGFiOTFvMm5PVW1sc19BWXdmdnJ3NXduY0NzOS1pTzZsa3NTVWhYZEN2OFV3S1BrOVpvV2FhdjBtNkZaNUtCVEZwV3JvSkJTOWxnU2dpZG5SLXd1ZVdkX1hSODJFTGd0ZHVZb3BiX19fZjVnR2VvcjN3eTk0SXN4V05hSGpNYlZJVG8yZkZxa196OUNuRGs?oc=5",
+      "description": "American cruise ship passengers push for home quarantine after hantavirus exposure &nbsp;&nbsp; CIDRAP",
       "source": "Google News",
       "date": "2026-05-20T07:00:00+00:00",
       "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
-      "title": "American cruise ship passengers push for home quarantine after hantavirus exposure - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclQtMWg3Mkd2QzIySlpkc3NZWjZodFdHTm1FTXhnbVRnTGFiOTFvMm5PVW1sc19BWXdmdnJ3NXduY0NzOS1pTzZsa3NTVWhYZEN2OFV3S1BrOVpvV2FhdjBtNkZaNUtCVEZwV3JvSkJTOWxnU2dpZG5SLXd1ZVdkX1hSODJFTGd0ZHVZb3BiX19fZjVnR2VvcjN3eTk0SXN4V05hSGpNYlZJVG8yZkZxa196OUNuRGs?oc=5",
-      "description": "American cruise ship passengers push for home quarantine after hantavirus exposure &nbsp;&nbsp; CIDRAP",
+      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
+      "description": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
       "source": "Google News",
       "date": "2026-05-20T07:00:00+00:00",
       "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
@@ -385,22 +401,6 @@
       "title": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEdKeXJKbUI1RVRQYURod2k2U3ZackRXTnAzQUdjSTR1d1ZQcExWZ3NCdmNaaEpqRENkMEx0WE5VS3RtMWMySjJRRjR5dW5KWU1CVnFhUmF6SWo3Ti0wVGFhRG1TUnc4RkRqOGtyYWtWN053RTVSMklpN2p2eUhQOUMyZXc4eTNXcWZORTBLMjBlMW45Q0NxRWtNaGRhUGJubHRXaHJhdDdKMUtYV1JQelJn?oc=5",
       "description": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries &nbsp;&nbsp; CIDRAP",
-      "source": "Google News",
-      "date": "2026-05-15T07:00:00+00:00",
-      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways - Association of State and Territorial Health Officials | ASTHO",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3dIZTZQNS1WYU1mdWFBM3JVcHVtZjkydThtdmR6NF9SckMxeVl5UHVNWFdtOUZOdVdIQWlfUWx1OE1GYlRLa29mQU1RRk8zR0duTklSMHVBZkNQSVZtQll2MU42Z3hEZmhKdmx2OU43TGVNM3RWZG1CRFU3MDliZUJCQ0JjRm1QSGJESjZUbmFYSmlxSUJLVnI0Y3B2VDQ?oc=5",
-      "description": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways &nbsp;&nbsp; Association of State and Territorial Health Officials | ASTHO",
-      "source": "Google News",
-      "date": "2026-05-15T07:00:00+00:00",
-      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "CDC says 41 across U.S. being monitored for hantavirus - American Hospital Association",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHT3VoTDFiV1hwZ05XU0R2aHNGVlBQRFJqeTk0b0xQUmtkWjczZUtVVmE3ZkYtSEJoVlZoRjBmbEc1Rk8wUUFmaEl6VVBvem4weHJTMG9xV1RCYlhIT0hMMF9rb090RHNIaXFSZTRIZ2k2WjYwV2huYWpQajR5b0pLNEdDbnZTTHJtWUw1RHRrRFNRZE0xZg?oc=5",
-      "description": "CDC says 41 across U.S. being monitored for hantavirus &nbsp;&nbsp; American Hospital Association",
       "source": "Google News",
       "date": "2026-05-15T07:00:00+00:00",
       "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
