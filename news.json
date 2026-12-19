@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:29:17.382244+00:00",
+  "updated": "2026-12-19T15:42:16.805765+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -14,28 +14,12 @@
       "raw_date": "Wed, 16 Dec 2026 16:47:00 GMT"
     },
     {
-      "title": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production - CEPI",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVlPWmMxd3VhREt0Tl9WUEwwZy1QWjF6SkMweURLb1R1Q0o1eXhIb3JQZ1pqNlRSdmluaWNsXzQ2NzRqNDZXdGkwZEtqNWNpYVZIRk9DZ0haWk9JMVJXNU9tNmNPal81cERkSTM1VnNKYnhzTnladzY2ZElPWDM1cWRUM2U5bENLVXJmMEE4dUljVlBfdTNXZTE1N01kdw?oc=5",
-      "description": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production &nbsp;&nbsp; CEPI",
-      "source": "Google News",
-      "date": "2026-12-16T08:00:00+00:00",
-      "raw_date": "Wed, 16 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
       "description": "Hantavirus - timeline &nbsp;&nbsp; European Centre for Disease Prevention and Control (ECDC)",
       "source": "Google News",
       "date": "2026-12-07T09:53:51+00:00",
       "raw_date": "Mon, 07 Dec 2026 09:53:51 GMT"
-    },
-    {
-      "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
-      "description": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius &nbsp;&nbsp; Government.nl",
-      "source": "Google News",
-      "date": "2026-12-05T08:00:00+00:00",
-      "raw_date": "Sat, 05 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
@@ -196,6 +180,14 @@
       "source": "Google News",
       "date": "2026-07-20T07:00:00+00:00",
       "raw_date": "Mon, 20 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "U.S. citizens on hantavirus cruise ship monitored at Nebraska Medicine - American Hospital Association",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVkVuUFM0UXk3MFBzMW82WmJEX3JFVGVhRDVNbmtWQWEwVjNEcGxwbWtNdFAyRmh3ZUY3OVlzLWVkczV2OVlVSGc0T3c2SmlySGZWNEhKNFhlVWFoSW1uOGJzc19hWUhjWUdfeTFueWNoNW14Nm9ySk5qcmdncnRBcnAtajRPSnB4UGxxeVpreHRnelAzMUxVXzlDNGNGMS0xbDNhcllLVnh6LWtBa21WUHdkdV8?oc=5",
+      "description": "U.S. citizens on hantavirus cruise ship monitored at Nebraska Medicine &nbsp;&nbsp; American Hospital Association",
+      "source": "Google News",
+      "date": "2026-07-10T17:38:00+00:00",
+      "raw_date": "Fri, 10 Jul 2026 17:38:00 GMT"
     },
     {
       "title": "Hantavirus Town Hall: What Frontline Healthcare Staff Need to Know About Andes Hantavirus Preparedness - National Emerging Special Pathogens Training & Education Center",
@@ -401,6 +393,14 @@
       "title": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEdKeXJKbUI1RVRQYURod2k2U3ZackRXTnAzQUdjSTR1d1ZQcExWZ3NCdmNaaEpqRENkMEx0WE5VS3RtMWMySjJRRjR5dW5KWU1CVnFhUmF6SWo3Ti0wVGFhRG1TUnc4RkRqOGtyYWtWN053RTVSMklpN2p2eUhQOUMyZXc4eTNXcWZORTBLMjBlMW45Q0NxRWtNaGRhUGJubHRXaHJhdDdKMUtYV1JQelJn?oc=5",
       "description": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries &nbsp;&nbsp; CIDRAP",
+      "source": "Google News",
+      "date": "2026-05-15T07:00:00+00:00",
+      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways - Association of State and Territorial Health Officials | ASTHO",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3dIZTZQNS1WYU1mdWFBM3JVcHVtZjkydThtdmR6NF9SckMxeVl5UHVNWFdtOUZOdVdIQWlfUWx1OE1GYlRLa29mQU1RRk8zR0duTklSMHVBZkNQSVZtQll2MU42Z3hEZmhKdmx2OU43TGVNM3RWZG1CRFU3MDliZUJCQ0JjRm1QSGJESjZUbmFYSmlxSUJLVnI0Y3B2VDQ?oc=5",
+      "description": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways &nbsp;&nbsp; Association of State and Territorial Health Officials | ASTHO",
       "source": "Google News",
       "date": "2026-05-15T07:00:00+00:00",
       "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
