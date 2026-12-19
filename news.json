@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-19T04:12:11.297115+00:00",
+  "updated": "2026-12-19T10:29:17.382244+00:00",
   "total": 50,
   "sources": [
     "Google News"
   ],
   "articles": [
-    {
-      "title": "Review Proposes Glycocalyx Injury as a Possible Link to HFRS Kidney Damage - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNi1HS3JUUXdiZFROVk5EaFFqenYzaE9EWGMwQ2FxT1V3UjFZblBQQkw1elNELVVnWC1aRDhpdDlHTmg4QjJqNnQyTWlSZVYzQU8wYThZSWh1aHY5TndFTWkycEpVMDNvU3lqWWpvcU5kRkFLVFJRLUZFS3VGc0RkMkI5MzJMVFpZcUc3WERObENPNTh3eFhjdGQ1XzJPZF8z?oc=5",
-      "description": "Review Proposes Glycocalyx Injury as a Possible Link to HFRS Kidney Damage &nbsp;&nbsp; Bioengineer.org",
-      "source": "Google News",
-      "date": "2026-12-18T15:47:04+00:00",
-      "raw_date": "Fri, 18 Dec 2026 15:47:04 GMT"
-    },
-    {
-      "title": "Top 5 Infectious Disease Content of 2026 - The American Journal of Managed Care",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RaWkwODZFMWRsazZZcGJuQ2xVTjdSekdvTXdPV1VWYnVUUE84eE1aSHk5QkpTTDB0anhqNFdxa1hYbHFXd3l3NjVYTFd0OFBLMWhwazNESlVzMXVCeVZzRzNocmNaSmdiQmNOeFpTaG02RVAy?oc=5",
-      "description": "Top 5 Infectious Disease Content of 2026 &nbsp;&nbsp; The American Journal of Managed Care",
-      "source": "Google News",
-      "date": "2026-12-17T18:14:22+00:00",
-      "raw_date": "Thu, 17 Dec 2026 18:14:22 GMT"
-    },
     {
       "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5",
@@ -230,6 +214,14 @@
       "raw_date": "Wed, 24 Jun 2026 07:00:00 GMT"
     },
     {
+      "title": "Could a hantavirus vaccine be on the horizon? - Gavi, the Vaccine Alliance",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pODN6WXNJWS1hcHN4ZU9CVUZmeTNOTzV5ZkY3X3ZxQlBqNFVVUUQ4QnR2R2E1Nk53cTFwMWMzOEkzZ3dJTEdweTlHYjF3MEUyYmlaZm43VE9VNjI0UWcyQ3lZdEtIZEVYUDZuWjlXcGdaal9hNldCbw?oc=5",
+      "description": "Could a hantavirus vaccine be on the horizon? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
+      "source": "Google News",
+      "date": "2026-06-17T07:00:00+00:00",
+      "raw_date": "Wed, 17 Jun 2026 07:00:00 GMT"
+    },
+    {
       "title": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak - World Health Organization (WHO)",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY281cWdWVUZzY1JnRlBsWi16Q2VoRkdLUm9wV29DQUxLM0MtTzg0WjFlVEctdHZKOTFKWDViUDFhVDFsWk9zQm5oM3QwMkhnZ3d1emJYMlJla1NIM2JsZW1ldWJlYjUzbF9kMWkzMVFUaXBrREc1bzNHa21CRFJIQVVrYk85QzI5bUtyb1I2eVZ1eVRNWkh5d1pTcXNzQ2c4Zmo4T3RZVDkzVGMxZExRNjJyVGRwY3FmaGszMElxcDJQd1RyUVctcUFkblBHREswS1RMeVNSMC1KUQ?oc=5",
       "description": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak &nbsp;&nbsp; World Health Organization (WHO)",
@@ -300,6 +292,14 @@
       "source": "Google News",
       "date": "2026-05-26T21:23:02+00:00",
       "raw_date": "Tue, 26 May 2026 21:23:02 GMT"
+    },
+    {
+      "title": "Why is hantavirus so deadly? It’s not what you may think - Science News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YcU5LRG9pTzJuYVptVm40dlR0UDJ2ZFBtcHlZQkpMclpORF9fdEczOHF6LXZSdUF5cEM5X0ZIdTNVYXR2UkJJcVFiRkFTMDRlQjlWeHZpc1lydERXd21kVFNUU0x2WXozMkt0NmwxN19nNFJyMWtrRkpWSnRVUQ?oc=5",
+      "description": "Why is hantavirus so deadly? It’s not what you may think &nbsp;&nbsp; Science News",
+      "source": "Google News",
+      "date": "2026-05-26T07:00:00+00:00",
+      "raw_date": "Tue, 26 May 2026 07:00:00 GMT"
     },
     {
       "title": "Cruise ship hantavirus outbreak in remote island communities - The Lancet",
