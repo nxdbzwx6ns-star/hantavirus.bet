@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:41:17.948779+00:00",
+  "updated": "2026-12-20T14:07:27.252757+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -86,17 +86,17 @@
       "raw_date": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5",
-      "description": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5",
+      "description": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
       "source": "Google News",
       "date": "2026-10-23T07:00:00+00:00",
       "raw_date": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5",
-      "description": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5",
+      "description": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
       "source": "Google News",
       "date": "2026-10-23T07:00:00+00:00",
       "raw_date": "Fri, 23 Oct 2026 07:00:00 GMT"
@@ -108,14 +108,6 @@
       "source": "Google News",
       "date": "2026-10-13T07:00:00+00:00",
       "raw_date": "Tue, 13 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Fractional optimal control of hantavirus transmission between rodents and humans - Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3bXlWOWNCbFFadGQ0VFlZNnJybjh5WVpSWERjTlBhQmlrVVM5eGpPMVprUko4QldTSDF4dmZvYUtvZWNDN1N3LWxWeFNubUxFOUNVTHlaMGdsOGlSVFRJ?oc=5",
-      "description": "Fractional optimal control of hantavirus transmission between rodents and humans &nbsp;&nbsp; Nature",
-      "source": "Google News",
-      "date": "2026-10-09T07:00:00+00:00",
-      "raw_date": "Fri, 09 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Of mice and men: Examining how hantavirus leaps from rodent to human - Virginia Tech News",
@@ -196,6 +188,14 @@
       "source": "Google News",
       "date": "2026-06-24T07:00:00+00:00",
       "raw_date": "Wed, 24 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Could a hantavirus vaccine be on the horizon? - Gavi, the Vaccine Alliance",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pODN6WXNJWS1hcHN4ZU9CVUZmeTNOTzV5ZkY3X3ZxQlBqNFVVUUQ4QnR2R2E1Nk53cTFwMWMzOEkzZ3dJTEdweTlHYjF3MEUyYmlaZm43VE9VNjI0UWcyQ3lZdEtIZEVYUDZuWjlXcGdaal9hNldCbw?oc=5",
+      "description": "Could a hantavirus vaccine be on the horizon? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
+      "source": "Google News",
+      "date": "2026-06-17T07:00:00+00:00",
+      "raw_date": "Wed, 17 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "Twenty-one countries launch coordinated Andes virus research initiative following hantavirus outbreak - World Health Organization (WHO)",
