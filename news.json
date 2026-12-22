@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:29:04.127271+00:00",
+  "updated": "2026-12-22T03:03:19.990805+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -92,6 +92,14 @@
       "source": "Google News",
       "date": "2026-11-09T08:00:00+00:00",
       "raw_date": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Russia records hantavirus outbreak: Local media - Outbreak News Today",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTR3a0Q1c2ZsQlBZNXhGYy13YlJtVkU5WVJwZWlDX29YLVVfLUNCd2hfT2V5RDNORTBOdEpXNFlUX2Zsa09aNktNTzNJenk3Mi1YUWIzSUN0TlYzZG5LQUkyRnB6WGRjVXhCdlNwWmJCamhHaUg3WkU0TDVwR2M5dQ?oc=5",
+      "description": "Russia records hantavirus outbreak: Local media &nbsp;&nbsp; Outbreak News Today",
+      "source": "Google News",
+      "date": "2026-11-03T08:00:00+00:00",
+      "raw_date": "Tue, 03 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
@@ -393,14 +401,6 @@
       "title": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways - Association of State and Territorial Health Officials | ASTHO",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc3dIZTZQNS1WYU1mdWFBM3JVcHVtZjkydThtdmR6NF9SckMxeVl5UHVNWFdtOUZOdVdIQWlfUWx1OE1GYlRLa29mQU1RRk8zR0duTklSMHVBZkNQSVZtQll2MU42Z3hEZmhKdmx2OU43TGVNM3RWZG1CRFU3MDliZUJCQ0JjRm1QSGJESjZUbmFYSmlxSUJLVnI0Y3B2VDQ?oc=5",
       "description": "The Public Health Response to Hantavirus: Key Actions, Perspectives, and Takeaways &nbsp;&nbsp; Association of State and Territorial Health Officials | ASTHO",
-      "source": "Google News",
-      "date": "2026-05-15T07:00:00+00:00",
-      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "CDC says 41 across U.S. being monitored for hantavirus - American Hospital Association",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHT3VoTDFiV1hwZ05XU0R2aHNGVlBQRFJqeTk0b0xQUmtkWjczZUtVVmE3ZkYtSEJoVlZoRjBmbEc1Rk8wUUFmaEl6VVBvem4weHJTMG9xV1RCYlhIT0hMMF9rb090RHNIaXFSZTRIZ2k2WjYwV2huYWpQajR5b0pLNEdDbnZTTHJtWUw1RHRrRFNRZE0xZg?oc=5",
-      "description": "CDC says 41 across U.S. being monitored for hantavirus &nbsp;&nbsp; American Hospital Association",
       "source": "Google News",
       "date": "2026-05-15T07:00:00+00:00",
       "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
