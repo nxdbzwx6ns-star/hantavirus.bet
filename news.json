@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:53:54.535952+00:00",
+  "updated": "2026-12-26T11:28:56.699711+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -129,6 +129,14 @@
       "title": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFNFX2NXcXVsU3dlYURXMUFhSTRsRnlJdFBzSURiUE1kQTEwYm9SVERZa1hUMldIVS1Xamc3SzNGSWVHRUt0S2h1WHoyWl9kdWViRm9BeXRXVFBJZTZFRG5POGQzYlRVSjZkT2tiUmlLam5IdVd2WHdTa2M2UUt1WE5uWVZwQUU5Nm02RWVTNVJ1T1JpX285Y2poTThSLWxoOExmY0d1ejA2Um96ZGVkV3Q0eUFVSFhmai14SFdjLXk?oc=5",
       "description": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "source": "Google News",
+      "date": "2026-09-22T07:00:00+00:00",
+      "raw_date": "Tue, 22 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Hantavirus Lessons: Can Cooperation Curb Future Outbreaks? - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUVxdUs4THNFUjlDS2ltVldJODN5QU4xV1BKNzkwalZ1OEVfUmh1RGxmNDJfak9fajB5VnRXVHlnZW8xWmxheFVaeWUxTUkycVF4MVNQWkdNYTRUWndGeEY2bWowLU9Ba2xwN3RaVGpjQXhJcVRMVnVlUDB0NURTeXBadjhkVlVJRXdZRFgwZXMwV2R2T2d3X1Y5ajJwZzcwLWRILUU1T1JaQQ?oc=5",
+      "description": "Hantavirus Lessons: Can Cooperation Curb Future Outbreaks? &nbsp;&nbsp; Medscape",
       "source": "Google News",
       "date": "2026-09-22T07:00:00+00:00",
       "raw_date": "Tue, 22 Sep 2026 07:00:00 GMT"
@@ -350,25 +358,9 @@
       "raw_date": "Thu, 21 May 2026 07:00:00 GMT"
     },
     {
-      "title": "Hantavirus: What to Know and Next Steps for Health Systems - Johns Hopkins Medicine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhxZ3lvUkZpZG1KT3FHNVpRRjdGNUJuZEpsR19oejNPMnc5OGFRVld4RWxnOG5tZ0NXcWQyNThVTzNOMmVaYlNxMXVWRENXWDhiWU1MMF9Tck5WNUc5RUhldWJRdWRDYUVTeUpVX3hNQnFVMHQtcF9PWC1WUVRPX3U1WnluZ0p3Q3N1QmJDQ1l0NGdqZndEY0o1VERGOUhJNVo0YzhTMzdyVEtDdGRBYTRLajE3OTFuVWhKRlVqVi01azA?oc=5",
-      "description": "Hantavirus: What to Know and Next Steps for Health Systems &nbsp;&nbsp; Johns Hopkins Medicine",
-      "source": "Google News",
-      "date": "2026-05-21T07:00:00+00:00",
-      "raw_date": "Thu, 21 May 2026 07:00:00 GMT"
-    },
-    {
       "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5",
       "description": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
-      "source": "Google News",
-      "date": "2026-05-20T07:00:00+00:00",
-      "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "American cruise ship passengers push for home quarantine after hantavirus exposure - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclQtMWg3Mkd2QzIySlpkc3NZWjZodFdHTm1FTXhnbVRnTGFiOTFvMm5PVW1sc19BWXdmdnJ3NXduY0NzOS1pTzZsa3NTVWhYZEN2OFV3S1BrOVpvV2FhdjBtNkZaNUtCVEZwV3JvSkJTOWxnU2dpZG5SLXd1ZVdkX1hSODJFTGd0ZHVZb3BiX19fZjVnR2VvcjN3eTk0SXN4V05hSGpNYlZJVG8yZkZxa196OUNuRGs?oc=5",
-      "description": "American cruise ship passengers push for home quarantine after hantavirus exposure &nbsp;&nbsp; CIDRAP",
       "source": "Google News",
       "date": "2026-05-20T07:00:00+00:00",
       "raw_date": "Wed, 20 May 2026 07:00:00 GMT"
@@ -396,6 +388,14 @@
       "source": "Google News",
       "date": "2026-05-17T07:00:00+00:00",
       "raw_date": "Sun, 17 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "CDC says 41 across U.S. being monitored for hantavirus | AHA News - American Hospital Association",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHT3VoTDFiV1hwZ05XU0R2aHNGVlBQRFJqeTk0b0xQUmtkWjczZUtVVmE3ZkYtSEJoVlZoRjBmbEc1Rk8wUUFmaEl6VVBvem4weHJTMG9xV1RCYlhIT0hMMF9rb090RHNIaXFSZTRIZ2k2WjYwV2huYWpQajR5b0pLNEdDbnZTTHJtWUw1RHRrRFNRZE0xZg?oc=5",
+      "description": "CDC says 41 across U.S. being monitored for hantavirus | AHA News &nbsp;&nbsp; American Hospital Association",
+      "source": "Google News",
+      "date": "2026-05-15T07:00:00+00:00",
+      "raw_date": "Fri, 15 May 2026 07:00:00 GMT"
     },
     {
       "title": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries - CIDRAP",
