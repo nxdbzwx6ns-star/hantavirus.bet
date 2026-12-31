@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:13:42.635998+00:00",
+  "updated": "2026-12-31T10:17:12.786378+00:00",
   "total": 50,
   "sources": [
     "Google News"
@@ -20,6 +20,14 @@
       "source": "Google News",
       "date": "2026-12-29T13:00:00+00:00",
       "raw_date": "Tue, 29 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "title": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVFxQTZQbEFJdm9jTU5qVFFlbUh1Z2tCRDhCZHBlY3NneVhwN0VEV1lJOUlZVjVoNUxfMGVsbmVpcGkwVTF6TWVRWTlhb0xSamJaZU5QMFJoZ0lNME1BT0FoRlJCSmNnWW81cXN0QVBqb2RhSWhJTDRmYWE4eW4tcUdMVlFjcTBVVTVCMGFKOF9RMjhUX2ZJTFRnTzVyLW0zbk930gGoAUFVX3lxTE50VnEwRi1SSDJvaTZ0Z2VjVjZaNWlrZGlZa3BneElvZjJzcUZoRWlIZ0hXTzV4QW1TY21oVVRuMVRGZHB5X09fU3NFVWhtVVpNN3Q2aWR3UkpUM3lOamItODI2R2VWdnhjRnhQNC1ub1hqQzhmUUVRVG5idWt1Q0VIcVQ2NzRVWUF4N1NWclk4ZVZqSEF4RHBFYUpzNnl5SHZMbDhYdHlRMw?oc=5",
+      "description": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "source": "Google News",
+      "date": "2026-12-29T02:47:25+00:00",
+      "raw_date": "Tue, 29 Dec 2026 02:47:25 GMT"
     },
     {
       "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
@@ -396,14 +404,6 @@
       "source": "Google News",
       "date": "2026-05-18T07:00:00+00:00",
       "raw_date": "Mon, 18 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Hantavirus: What You Need to Know About the Virus - Unric",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45M3FneFFzUksyUUg3ZWQwUmZLY1l0Z3Vhd3ZPZW0yLWFBQ0VSR01DczNNZ1NwU1ZSc05JbEZtN1pKWDEzZ2NKZnRwcXJKZXpWMXc?oc=5",
-      "description": "Hantavirus: What You Need to Know About the Virus &nbsp;&nbsp; Unric",
-      "source": "Google News",
-      "date": "2026-05-17T07:00:00+00:00",
-      "raw_date": "Sun, 17 May 2026 07:00:00 GMT"
     }
   ]
 }
